@@ -261,7 +261,7 @@ O Orys retorna o plano completo com diagnóstico do padrão, intervenção, rubr
 
 Licença MIT — veja [LICENSE](./LICENSE).
 
-A **metodologia** (Orys Learning Architecture™), **os 10 Padrões Orys™**, e o **conteúdo do livro** (*Orys Learning Architecture™ Vol. 1*, de Souza, 2025) permanecem propriedade intelectual da **Dr. de Souza** e são referenciados sob uso acadêmico justo. Reprodução comercial da metodologia além do uso via plugin requer autorização por escrito.
+A **metodologia** (Orys Learning Architecture™), **os 10 Padrões Orys™**, e o **conteúdo do livro** (*Orys Learning Architecture™ Vol. 1*, de Souza, 2025) permanecem propriedade intelectual do **Dr. de Souza** e são referenciados sob uso acadêmico justo. Reprodução comercial da metodologia além do uso via plugin requer autorização por escrito.
 
 ### Citação acadêmica
 
