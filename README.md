@@ -261,7 +261,7 @@ O Orys retorna o plano completo com diagnóstico do padrão, intervenção, rubr
 
 Licença MIT — veja [LICENSE](./LICENSE).
 
-A **metodologia** (Orys Learning Architecture™), **os 10 Padrões Orys™**, e o **conteúdo do livro** (*Orys Learning Architecture™ Vol. 1*, de Souza, 2025) permanecem propriedade intelectual da **Dra. de Souza** e são referenciados sob uso acadêmico justo. Reprodução comercial da metodologia além do uso via plugin requer autorização por escrito.
+A **metodologia** (Orys Learning Architecture™), **os 10 Padrões Orys™**, e o **conteúdo do livro** (*Orys Learning Architecture™ Vol. 1*, de Souza, 2025) permanecem propriedade intelectual da **Dr. de Souza** e são referenciados sob uso acadêmico justo. Reprodução comercial da metodologia além do uso via plugin requer autorização por escrito.
 
 ### Citação acadêmica
 
@@ -271,7 +271,7 @@ A **metodologia** (Orys Learning Architecture™), **os 10 Padrões Orys™**, e
 
 ## 🌅 About Dr. de Souza
 
-DR. DE.SOUZ.AI is the personal brand of Dr. de Souza, PhD — researcher and practitioner in adult learning, higher-education pedagogy, and AI-mediated instruction. Her work integrates Bloom's Taxonomy, Big Five soft skills, neurodidactics, and the original Orys Learning Architecture™ methodology developed for the Gen Z + AI era.
+DR. DE.SOUZ.AI is the personal brand of Dr. de Souza, PhD — researcher and practitioner in adult learning, higher-education pedagogy, and AI-mediated instruction. Dr. de Souza's work integrates Bloom's Taxonomy, Big Five soft skills, neurodidactics, and the original Orys Learning Architecture™ methodology developed for the Gen Z + AI era.
 
 📚 Book: *Orys Learning Architecture™ Vol. 1* (2025)
 🌐 Web: https://drdesouza.ai
